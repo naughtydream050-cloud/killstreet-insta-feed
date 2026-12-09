@@ -1,23 +1,6 @@
 {
   "videos": [
     {
-      "story_id": "18399079366094074",
-      "container_id": "18080218712476636",
-      "product_title": "BUCK PANTS KRUMP TERMINOLOGY PRINT Dirty-Processed Paint",
-      "product_page_url": "https://killstreet2.base.shop/items/139697607",
-      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-07-18_29648248907.mp4",
-      "prepared_date_jst": "2026-07-18",
-      "posted_date_jst": "2026-07-18",
-      "posted_at": "2026-07-18T14:34:38.110Z",
-      "source": "hf_video_auto",
-      "generation_mode": "static_product_video_fallback",
-      "hf_attempted_at": "2026-07-18T14:33:38.136Z",
-      "hf_error": "RuntimeError",
-      "hf_skip_reason": "",
-      "instagram_publish_status": "published",
-      "github_run_id": "29648248907"
-    },
-    {
       "story_id": "18094097543052532",
       "container_id": "18080561567476636",
       "product_title": "Trompe l&#039;oeil Full Print KILLSTREET Signature",
@@ -4939,6 +4922,50 @@
       "story_status": "hf_video_published",
       "instagram_publish_status": "hf_video_published",
       "github_run_id": "47975899643"
+    },
+    {
+      "story_id": "18093417719267078",
+      "container_id": "18100841627476636",
+      "product_title": "\"KILLSTREET\" Distressed Trompe l&#039;oeil Denim T-Shirt",
+      "product_page_url": "https://killstreet2.base.shop/items/137873781",
+      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-12-09_48193820128.mp4",
+      "prepared_date_jst": "2026-12-09",
+      "posted_date_jst": "2026-12-09",
+      "posted_at": "2026-12-09T00:14:45.549Z",
+      "source": "hf_video_auto",
+      "generation_mode": "hf_video",
+      "cloudflare_status": "not_eligible_free",
+      "cloudflare_model": "",
+      "cloudflare_error": "paid_api_disabled_by_free_only_policy",
+      "openrouter_status": "not_eligible_free",
+      "openrouter_model": "",
+      "openrouter_error": "paid_api_disabled_by_free_only_policy",
+      "estimated_cost_usd": 0,
+      "hf_attempted_at": "2026-12-09T00:12:31.155Z",
+      "hf_status": "generation_success",
+      "hf_error_type": "",
+      "hf_selected_space": "hugging-apps/kandinsky-6-lite-distill-5s",
+      "hf_attempt_count": 1,
+      "hf_attempts": [
+        {
+          "space": "hugging-apps/kandinsky-6-lite-distill-5s",
+          "label": "kandinsky_6_lite",
+          "endpoint": "/generate",
+          "attempt_type": "standard",
+          "duration": 5,
+          "height": null,
+          "width": null,
+          "status": "success",
+          "error_type": "",
+          "error": "",
+          "attempted_at": "2026-12-09T00:12:31.155Z"
+        }
+      ],
+      "hf_error": "",
+      "hf_skip_reason": "",
+      "story_status": "hf_video_published",
+      "instagram_publish_status": "hf_video_published",
+      "github_run_id": "48193820128"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. AI video story posting history only.",
