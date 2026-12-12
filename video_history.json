@@ -1,23 +1,6 @@
 {
   "videos": [
     {
-      "story_id": "18086901194536123",
-      "container_id": "18081173513476636",
-      "product_title": "K.F.B SESSION collaboration Tshirt\"RUDE DOGZ\"",
-      "product_page_url": "https://killstreet2.base.shop/items/145779177",
-      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-07-25_30104221001.mp4",
-      "prepared_date_jst": "2026-07-25",
-      "posted_date_jst": "2026-07-25",
-      "posted_at": "2026-07-24T15:13:04.324Z",
-      "source": "hf_video_auto",
-      "generation_mode": "static_product_video_fallback",
-      "hf_attempted_at": "2026-07-24T15:12:04.624Z",
-      "hf_error": "RuntimeError",
-      "hf_skip_reason": "",
-      "instagram_publish_status": "published",
-      "github_run_id": "30104221001"
-    },
-    {
       "story_id": "17960830800141373",
       "container_id": "18081470606476636",
       "product_title": "9ma 4 KRUMP collaboration T-shirt denim Print Dirty Paint",
@@ -5062,6 +5045,50 @@
       "story_status": "hf_video_published",
       "instagram_publish_status": "hf_video_published",
       "github_run_id": "48730282599"
+    },
+    {
+      "story_id": "17991837069109384",
+      "container_id": "18101225114476636",
+      "product_title": "Full Design KRUMP Terminology BUCK T-shirt",
+      "product_page_url": "https://killstreet2.base.shop/items/139620541",
+      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-12-12_48942625936.mp4",
+      "prepared_date_jst": "2026-12-12",
+      "posted_date_jst": "2026-12-12",
+      "posted_at": "2026-12-12T06:39:47.073Z",
+      "source": "hf_video_auto",
+      "generation_mode": "static_product_video_fallback",
+      "cloudflare_status": "not_eligible_free",
+      "cloudflare_model": "",
+      "cloudflare_error": "paid_api_disabled_by_free_only_policy",
+      "openrouter_status": "not_eligible_free",
+      "openrouter_model": "",
+      "openrouter_error": "paid_api_disabled_by_free_only_policy",
+      "estimated_cost_usd": 0,
+      "hf_attempted_at": "2026-12-12T06:38:52.179Z",
+      "hf_status": "worker_error",
+      "hf_error_type": "worker_error",
+      "hf_selected_space": "",
+      "hf_attempt_count": 1,
+      "hf_attempts": [
+        {
+          "space": "hugging-apps/kandinsky-6-lite-distill-5s",
+          "label": "kandinsky_6_lite",
+          "endpoint": "/generate",
+          "attempt_type": "standard",
+          "duration": 5,
+          "height": null,
+          "width": null,
+          "status": "failed",
+          "error_type": "worker_error",
+          "error": "name=Error | message=An unknown error occurred while making a prediction. | stack=Error: An unknown error occurred while making a prediction. |     at Client.predict (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:1247:19) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) |     at async generateHfVideo (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/scripts/video_ai_story_auto.",
+          "attempted_at": "2026-12-12T06:38:52.179Z"
+        }
+      ],
+      "hf_error": "name=Error | message=An unknown error occurred while making a prediction. | stack=Error: An unknown error occurred while making a prediction. |     at Client.predict (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:1247:19) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) |     at async generateHfVideo (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/scripts/video_ai_story_auto.mjs:580:18) | props={\"type\":\"status\",\"endpoint\":\"/generate\",\"fn_index\":0,\"time\":\"2026-12-12T06:38:53.607Z\",\"queue\":true,\"title\":\"ZeroGPU worker error\",\"visible\":true,\"duration\":10,\"stage\":\"error\",\"success\":false}",
+      "hf_skip_reason": "",
+      "story_status": "fallback_published",
+      "instagram_publish_status": "fallback_published",
+      "github_run_id": "48942625936"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. AI video story posting history only.",
