@@ -1,23 +1,6 @@
 {
   "videos": [
     {
-      "story_id": "18120674633490329",
-      "container_id": "18082699625476636",
-      "product_title": "VINTAGE Dirty Paint Processed \"ワルモノ\" T-Shirt",
-      "product_page_url": "https://killstreet2.base.shop/items/137849083",
-      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-08-04_30830088138.mp4",
-      "prepared_date_jst": "2026-08-04",
-      "posted_date_jst": "2026-08-04",
-      "posted_at": "2026-08-03T16:01:18.315Z",
-      "source": "hf_video_auto",
-      "generation_mode": "static_product_video_fallback",
-      "hf_attempted_at": "2026-08-03T16:00:16.703Z",
-      "hf_error": "RuntimeError",
-      "hf_skip_reason": "",
-      "instagram_publish_status": "published",
-      "github_run_id": "30830088138"
-    },
-    {
       "story_id": "18093532313525656",
       "container_id": "18082978676476636",
       "product_title": "\"生-Raw-\" Print Running Script Processed T-Shirt",
@@ -5197,6 +5180,50 @@
       "story_status": "fallback_published",
       "instagram_publish_status": "fallback_published",
       "github_run_id": "49737071481"
+    },
+    {
+      "story_id": "18123366266003278",
+      "container_id": "18101793314476636",
+      "product_title": "K.F.B SESSION collaboration Tshirt\"RUDE DOGZ\"",
+      "product_page_url": "https://killstreet2.base.shop/items/145779177",
+      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-12-17_49913767144.mp4",
+      "prepared_date_jst": "2026-12-17",
+      "posted_date_jst": "2026-12-17",
+      "posted_at": "2026-12-16T21:53:59.219Z",
+      "source": "hf_video_auto",
+      "generation_mode": "hf_video",
+      "cloudflare_status": "not_eligible_free",
+      "cloudflare_model": "",
+      "cloudflare_error": "paid_api_disabled_by_free_only_policy",
+      "openrouter_status": "not_eligible_free",
+      "openrouter_model": "",
+      "openrouter_error": "paid_api_disabled_by_free_only_policy",
+      "estimated_cost_usd": 0,
+      "hf_attempted_at": "2026-12-16T21:51:43.146Z",
+      "hf_status": "generation_success",
+      "hf_error_type": "",
+      "hf_selected_space": "hugging-apps/kandinsky-6-lite-distill-5s",
+      "hf_attempt_count": 1,
+      "hf_attempts": [
+        {
+          "space": "hugging-apps/kandinsky-6-lite-distill-5s",
+          "label": "kandinsky_6_lite",
+          "endpoint": "/generate",
+          "attempt_type": "standard",
+          "duration": 5,
+          "height": null,
+          "width": null,
+          "status": "success",
+          "error_type": "",
+          "error": "",
+          "attempted_at": "2026-12-16T21:51:43.146Z"
+        }
+      ],
+      "hf_error": "",
+      "hf_skip_reason": "",
+      "story_status": "hf_video_published",
+      "instagram_publish_status": "hf_video_published",
+      "github_run_id": "49913767144"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. AI video story posting history only.",
