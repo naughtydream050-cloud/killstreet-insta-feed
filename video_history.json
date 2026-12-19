@@ -1,23 +1,6 @@
 {
   "videos": [
     {
-      "story_id": "18340621720271529",
-      "container_id": "18083546696476636",
-      "product_title": "\"KRUMP愛\"COTTON BASIC BUCK T-shirt",
-      "product_page_url": "https://killstreet2.base.shop/items/138757915",
-      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-08-09_31317449661.mp4",
-      "prepared_date_jst": "2026-08-09",
-      "posted_date_jst": "2026-08-09",
-      "posted_at": "2026-08-09T14:05:06.042Z",
-      "source": "hf_video_auto",
-      "generation_mode": "static_product_video_fallback",
-      "hf_attempted_at": "2026-08-09T14:04:07.130Z",
-      "hf_error": "RuntimeError",
-      "hf_skip_reason": "",
-      "instagram_publish_status": "published",
-      "github_run_id": "31317449661"
-    },
-    {
       "story_id": "18135441715612128",
       "container_id": "18083842982476636",
       "product_title": "Trompe l&#039;oeil Full Print KILLSTREET Signature Pullover Hoodie",
@@ -5278,6 +5261,50 @@
       "story_status": "fallback_published",
       "instagram_publish_status": "fallback_published",
       "github_run_id": "50358078906"
+    },
+    {
+      "story_id": "17920960164535741",
+      "container_id": "18102311681476636",
+      "product_title": "KILLSTREET✖︎BUCK UP collaboration T-shirt",
+      "product_page_url": "https://killstreet2.base.shop/items/152395030",
+      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-12-20_50519059228.mp4",
+      "prepared_date_jst": "2026-12-20",
+      "posted_date_jst": "2026-12-20",
+      "posted_at": "2026-12-19T17:45:32.103Z",
+      "source": "hf_video_auto",
+      "generation_mode": "static_product_video_fallback",
+      "cloudflare_status": "not_eligible_free",
+      "cloudflare_model": "",
+      "cloudflare_error": "paid_api_disabled_by_free_only_policy",
+      "openrouter_status": "not_eligible_free",
+      "openrouter_model": "",
+      "openrouter_error": "paid_api_disabled_by_free_only_policy",
+      "estimated_cost_usd": 0,
+      "hf_attempted_at": "2026-12-19T17:44:52.062Z",
+      "hf_status": "generation_failed",
+      "hf_error_type": "generation_failed",
+      "hf_selected_space": "",
+      "hf_attempt_count": 1,
+      "hf_attempts": [
+        {
+          "space": "hugging-apps/kandinsky-6-lite-distill-5s",
+          "label": "kandinsky_6_lite",
+          "endpoint": "/generate",
+          "attempt_type": "standard",
+          "duration": 5,
+          "height": null,
+          "width": null,
+          "status": "failed",
+          "error_type": "generation_failed",
+          "error": "name=Error | message=Could not resolve app config. (received status 404 when fetching the app config) | stack=Error: Could not resolve app config. (received status 404 when fetching the app config) |     at handleConfigResponse (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:438:8) |     at Client.resolve_config (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:411:24) | ",
+          "attempted_at": "2026-12-19T17:44:52.062Z"
+        }
+      ],
+      "hf_error": "name=Error | message=Could not resolve app config. (received status 404 when fetching the app config) | stack=Error: Could not resolve app config. (received status 404 when fetching the app config) |     at handleConfigResponse (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:438:8) |     at Client.resolve_config (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:411:24) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)",
+      "hf_skip_reason": "",
+      "story_status": "fallback_published",
+      "instagram_publish_status": "fallback_published",
+      "github_run_id": "50519059228"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. AI video story posting history only.",
