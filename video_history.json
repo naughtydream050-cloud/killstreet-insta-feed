@@ -1,23 +1,6 @@
 {
   "videos": [
     {
-      "story_id": "18135441715612128",
-      "container_id": "18083842982476636",
-      "product_title": "Trompe l&#039;oeil Full Print KILLSTREET Signature Pullover Hoodie",
-      "product_page_url": "https://killstreet2.base.shop/items/139600268",
-      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-08-11_31502179796.mp4",
-      "prepared_date_jst": "2026-08-11",
-      "posted_date_jst": "2026-08-11",
-      "posted_at": "2026-08-11T14:34:54.494Z",
-      "source": "hf_video_auto",
-      "generation_mode": "static_product_video_fallback",
-      "hf_attempted_at": "2026-08-11T14:33:56.709Z",
-      "hf_error": "RuntimeError",
-      "hf_skip_reason": "",
-      "instagram_publish_status": "published",
-      "github_run_id": "31502179796"
-    },
-    {
       "story_id": "",
       "container_id": "",
       "product_title": "Full Design KRUMP Terminology BUCK T-shirt",
@@ -5305,6 +5288,50 @@
       "story_status": "fallback_published",
       "instagram_publish_status": "fallback_published",
       "github_run_id": "50519059228"
+    },
+    {
+      "story_id": "",
+      "container_id": "",
+      "product_title": "VINTAGE-Processed \"ワルモノ\" T-shirt",
+      "product_page_url": "https://killstreet2.base.shop/items/137814369",
+      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-12-21_50659281116.mp4",
+      "prepared_date_jst": "2026-12-21",
+      "posted_date_jst": "",
+      "posted_at": "",
+      "source": "hf_video_auto",
+      "generation_mode": "static_product_video_fallback",
+      "cloudflare_status": "not_eligible_free",
+      "cloudflare_model": "",
+      "cloudflare_error": "paid_api_disabled_by_free_only_policy",
+      "openrouter_status": "not_eligible_free",
+      "openrouter_model": "",
+      "openrouter_error": "paid_api_disabled_by_free_only_policy",
+      "estimated_cost_usd": 0,
+      "hf_attempted_at": "2026-12-20T17:52:09.265Z",
+      "hf_status": "generation_failed",
+      "hf_error_type": "generation_failed",
+      "hf_selected_space": "",
+      "hf_attempt_count": 1,
+      "hf_attempts": [
+        {
+          "space": "hugging-apps/kandinsky-6-lite-distill-5s",
+          "label": "kandinsky_6_lite",
+          "endpoint": "/generate",
+          "attempt_type": "standard",
+          "duration": 5,
+          "height": null,
+          "width": null,
+          "status": "failed",
+          "error_type": "generation_failed",
+          "error": "name=Error | message=Could not resolve app config. (received status 404 when fetching the app config) | stack=Error: Could not resolve app config. (received status 404 when fetching the app config) |     at handleConfigResponse (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:438:8) |     at Client.resolve_config (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:411:24) | ",
+          "attempted_at": "2026-12-20T17:52:09.265Z"
+        }
+      ],
+      "hf_error": "name=Error | message=Could not resolve app config. (received status 404 when fetching the app config) | stack=Error: Could not resolve app config. (received status 404 when fetching the app config) |     at handleConfigResponse (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:438:8) |     at Client.resolve_config (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:411:24) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)",
+      "hf_skip_reason": "",
+      "story_status": "fallback_prepared",
+      "instagram_publish_status": "prepared",
+      "github_run_id": "50659281116"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. AI video story posting history only.",
