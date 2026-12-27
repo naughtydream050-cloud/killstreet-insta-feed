@@ -1,23 +1,6 @@
 {
   "videos": [
     {
-      "story_id": "18104527211589437",
-      "container_id": "18085956890476636",
-      "product_title": "9ma 4 KRUMP collaboration T-shirt denim Print Dirty Paint",
-      "product_page_url": "https://killstreet2.base.shop/items/146635756",
-      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-08-25_32857901338.mp4",
-      "prepared_date_jst": "2026-08-25",
-      "posted_date_jst": "2026-08-25",
-      "posted_at": "2026-08-25T14:13:41.889Z",
-      "source": "hf_video_auto",
-      "generation_mode": "static_product_video_fallback",
-      "hf_attempted_at": "2026-08-25T14:11:33.651Z",
-      "hf_error": "name=Error | message=RuntimeError | stack=Error: RuntimeError |     at Client.predict (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:886:19) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) |     at async generateHfVideo (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/scripts/video_ai_story_auto.mjs:377:18) | props={\"type\":\"status\",\"endpoint\":\"/generate_video\",\"fn_index\":2,\"time\":\"2026-08-25T14:11:41.062Z\",\"queue\":true,\"title\":\"ZeroGPU worker error\",\"visible\":true,\"duration\":10,\"stage\":\"error\",\"success\":false}",
-      "hf_skip_reason": "",
-      "instagram_publish_status": "published",
-      "github_run_id": "32857901338"
-    },
-    {
       "story_id": "18110984207013781",
       "container_id": "18086096684476636",
       "product_title": "Classic \"喋りすぎ NO TALK\" Buck T-Shirt",
@@ -5536,6 +5519,50 @@
       "story_status": "fallback_published",
       "instagram_publish_status": "fallback_published",
       "github_run_id": "51988162922"
+    },
+    {
+      "story_id": "18140784598894270",
+      "container_id": "18103396391476636",
+      "product_title": "\"KILLSTREET\" Distressed Trompe l&#039;oeil Denim T-Shirt",
+      "product_page_url": "https://killstreet2.base.shop/items/137873781",
+      "video_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/killstreet_ai_video_story_2026-12-28_52152845922.mp4",
+      "prepared_date_jst": "2026-12-28",
+      "posted_date_jst": "2026-12-28",
+      "posted_at": "2026-12-27T18:32:22.415Z",
+      "source": "hf_video_auto",
+      "generation_mode": "static_product_video_fallback",
+      "cloudflare_status": "not_eligible_free",
+      "cloudflare_model": "",
+      "cloudflare_error": "paid_api_disabled_by_free_only_policy",
+      "openrouter_status": "not_eligible_free",
+      "openrouter_model": "",
+      "openrouter_error": "paid_api_disabled_by_free_only_policy",
+      "estimated_cost_usd": 0,
+      "hf_attempted_at": "2026-12-27T18:31:41.054Z",
+      "hf_status": "generation_failed",
+      "hf_error_type": "generation_failed",
+      "hf_selected_space": "",
+      "hf_attempt_count": 1,
+      "hf_attempts": [
+        {
+          "space": "hugging-apps/kandinsky-6-lite-distill-5s",
+          "label": "kandinsky_6_lite",
+          "endpoint": "/generate",
+          "attempt_type": "standard",
+          "duration": 5,
+          "height": null,
+          "width": null,
+          "status": "failed",
+          "error_type": "generation_failed",
+          "error": "name=Error | message=Could not resolve app config. (received status 404 when fetching the app config) | stack=Error: Could not resolve app config. (received status 404 when fetching the app config) |     at handleConfigResponse (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:438:8) |     at Client.resolve_config (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:411:24) | ",
+          "attempted_at": "2026-12-27T18:31:41.054Z"
+        }
+      ],
+      "hf_error": "name=Error | message=Could not resolve app config. (received status 404 when fetching the app config) | stack=Error: Could not resolve app config. (received status 404 when fetching the app config) |     at handleConfigResponse (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:438:8) |     at Client.resolve_config (file:///home/runner/work/killstreet-insta-feed/killstreet-insta-feed/node_modules/@gradio/client/dist/index.js:411:24) |     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)",
+      "hf_skip_reason": "",
+      "story_status": "fallback_published",
+      "instagram_publish_status": "fallback_published",
+      "github_run_id": "52152845922"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. AI video story posting history only.",
