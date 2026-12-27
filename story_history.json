@@ -1,16 +1,6 @@
 {
   "stories": [
     {
-      "asset_id": "17950605132285118",
-      "asset_type": "instagram_media",
-      "title": "\"人間不信\" Dirty painted state Long sleeve shirt",
-      "template": "night_cta",
-      "story_id": "18115469987013024",
-      "image_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/story_39817496012_night_cta_17950605132285118.jpg",
-      "shop_url": "https://killstreet2.base.shop/",
-      "posted_at": "2026-10-22T16:52:41.293435Z"
-    },
-    {
       "asset_id": "18074197661427549",
       "asset_type": "instagram_media",
       "title": "Trompe l'oeil Full Print KILLSTREET Signature",
@@ -1199,6 +1189,16 @@
       "image_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/story_51948911601_night_cta_18074197661427549.jpg",
       "shop_url": "https://killstreet2.base.shop/",
       "posted_at": "2026-12-26T12:40:00.050576Z"
+    },
+    {
+      "asset_id": "17969416905198743",
+      "asset_type": "instagram_media",
+      "title": "KILLSTREET — FRACTURED IDENTITY WINDBREAKER",
+      "template": "morning_worldview",
+      "story_id": "18118659239139006",
+      "image_url": "https://naughtydream050-cloud.github.io/killstreet-insta-feed/story/generated/story_52059386579_morning_worldview_17969416905198743.jpg",
+      "shop_url": "https://killstreet2.base.shop/",
+      "posted_at": "2026-12-27T04:55:02.829742Z"
     }
   ],
   "_comment": "Automatically maintained by GitHub Actions. Story history only. Do not edit manually.",
